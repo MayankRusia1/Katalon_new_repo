@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LoginTest</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8906f589-945d-40c6-9757-a62adb95ecd4</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>04ba1bd0-2070-4d9d-af54-cc560ede1588</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://the-internet.herokuapp.com/login'</defaultValue>
+      <description></description>
+      <id>04ba1bd0-2070-4d9d-af54-cc560ede1588</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+</TestCaseEntity>

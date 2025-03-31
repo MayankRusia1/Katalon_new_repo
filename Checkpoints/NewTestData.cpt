@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkpoint>
+   <description></description>
+   <name>NewTestData</name>
+   <tag></tag>
+   <source-info>
+      <is-from-test-data>true</is-from-test-data>
+      <source-url>Data Files/LoginData</source-url>
+   </source-info>
+   <taken-date>2025-03-31T09:46:58.245+05:30</taken-date>
+   <column-names>
+      <column-name>username</column-name>
+      <column-name>password</column-name>
+   </column-names>
+   <checkpoint-data><![CDATA[[
+  [
+    {
+      "value": "admin",
+      "checked": false
+    },
+    {
+      "value": "T6bVo8B8lVC7U1u1L64B7tu+ltX9y9HI",
+      "checked": false
+    }
+  ],
+  [
+    {
+      "value": "superPassword@123",
+      "checked": false
+    },
+    {
+      "value": "T6bVo9B8lVC7U0u1L64B6tu+ltX9y9HI",
+      "checked": false
+    }
+  ],
+  [
+    {
+      "value": "secretPassword432",
+      "checked": false
+    },
+    {
+      "value": "U6bVo8B8lVC7Z1u1L64B7tu+ltX9y9HJ",
+      "checked": false
+    }
+  ],
+  [
+    {
+      "value": "admin1234",
+      "checked": false
+    },
+    {
+      "value": "T6bVo7B8lVC2U1u9L64B2tu+ltX9y9HI",
+      "checked": false
+    }
+  ],
+  [
+    {
+      "value": "superSecretPassword",
+      "checked": false
+    },
+    {
+      "value": "X6bEo8V8lVW7U1u1P64B7tu+ltX9y9HI",
+      "checked": false
+    }
+  ]
+]]]></checkpoint-data>
+</checkpoint>
