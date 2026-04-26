@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Test_1_record_mode</name>
+   <tag>@sanity</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fb13c7b0-7974-475a-966b-19cee89b00aa</testCaseGuid>
+</TestCaseEntity>

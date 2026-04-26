@@ -1,0 +1,48 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Test_Suite_1,Chrome 134.0.6998.118,,,25-03-2025 17:59:35,25-03-2025 18:03:01,3m - 26.183s,PASSED
+,,,,,,,
+Test Cases/DemoTests/Test_2_recordmode,Chrome 134.0.6998.118,,@sanity,25-03-2025 18:01:16,25-03-2025 18:01:53,36.881s,PASSED
+"openBrowser("""")",Chrome 134.0.6998.118,,,25-03-2025 18:01:16,25-03-2025 18:01:20,3.718s,PASSED
+"navigateToUrl(""https://katalon-demo-cura.herokuapp.com/"")",Chrome 134.0.6998.118,,,25-03-2025 18:01:20,25-03-2025 18:01:28,8.215s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/a_Make Appointment (1)""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:28,25-03-2025 18:01:29,0.974s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/body_CURA Healthcare                       _fb9a78""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:29,25-03-2025 18:01:30,0.463s,PASSED
+"setText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Username_username (1)""), ""John Doe"")",Chrome 134.0.6998.118,,,25-03-2025 18:01:30,25-03-2025 18:01:31,0.809s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Password_password (1)""), ""AbzEx7tO3emM0/Pb8G34KRVI/H+ZUJKb"")",Chrome 134.0.6998.118,,,25-03-2025 18:01:31,25-03-2025 18:01:31,0.713s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/button_Login (1)""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:31,25-03-2025 18:01:33,1.810s,PASSED
+"setText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Username_username (1)""), ""John Doe"")",Chrome 134.0.6998.118,,,25-03-2025 18:01:33,25-03-2025 18:01:34,0.829s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Password_password (1)""), ""g3/DOGG74jC3Flrr3yH+3D/yKbOqqUNM"")",Chrome 134.0.6998.118,,,25-03-2025 18:01:34,25-03-2025 18:01:35,0.582s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/button_Login (1)""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:35,25-03-2025 18:01:36,1.634s,PASSED
+"selectOptionByValue(findTestObject(""Object Repository/Page_CURA Healthcare Service/select_Tokyo CURA Healthcare Center        _5b4107 (1)""), ""Seoul CURA Healthcare Center"", true)",Chrome 134.0.6998.118,,,25-03-2025 18:01:36,25-03-2025 18:01:38,1.303s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/label_Apply for hospital readmission (1)""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:38,25-03-2025 18:01:38,0.469s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/label_Medicare""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:38,25-03-2025 18:01:39,0.587s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/input_Visit Date (Required)_visit_date""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:39,25-03-2025 18:01:40,0.936s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/th_""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:40,25-03-2025 18:01:41,1.129s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/th__1""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:41,25-03-2025 18:01:42,0.918s,PASSED
+"doubleClick(findTestObject(""Object Repository/Page_CURA Healthcare Service/th__1_2""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:42,25-03-2025 18:01:42,0.812s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/th__1_2_3""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:42,25-03-2025 18:01:47,4.380s,PASSED
+"doubleClick(findTestObject(""Object Repository/Page_CURA Healthcare Service/th__1_2_3_4""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:47,25-03-2025 18:01:47,0.685s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/td_22""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:47,25-03-2025 18:01:48,0.640s,PASSED
+"setText(findTestObject(""Object Repository/Page_CURA Healthcare Service/textarea_Comment_comment (1)""), ""I want appointment for kidney disgnosis"")",Chrome 134.0.6998.118,,,25-03-2025 18:01:48,25-03-2025 18:01:49,1.320s,PASSED
+"click(findTestObject(""Object Repository/Page_CURA Healthcare Service/button_Book Appointment (1)""))",Chrome 134.0.6998.118,,,25-03-2025 18:01:49,25-03-2025 18:01:52,3.035s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Page_CURA Healthcare Service/h2_Appointment Confirmation (1)""), 0)",Chrome 134.0.6998.118,,,25-03-2025 18:01:52,25-03-2025 18:01:53,0.369s,PASSED
+closeBrowser(),Chrome 134.0.6998.118,,,25-03-2025 18:01:53,25-03-2025 18:01:53,0.443s,PASSED
+,,,,,,,
+Test Cases/DemoTests/Test3_manual_mode,Chrome 134.0.6998.118,,@sanity,25-03-2025 18:01:53,25-03-2025 18:02:13,20.107s,PASSED
+"openBrowser("""")",Chrome 134.0.6998.118,,,25-03-2025 18:01:54,25-03-2025 18:01:57,3.597s,PASSED
+"navigateToUrl(""https://the-internet.herokuapp.com/login"")",Chrome 134.0.6998.118,,,25-03-2025 18:01:57,25-03-2025 18:02:08,11.356s,PASSED
+"setText(findTestObject(""Page_The Internet/input_Username_username""), ""tomsmith"")",Chrome 134.0.6998.118,,,25-03-2025 18:02:08,25-03-2025 18:02:09,0.890s,PASSED
+"setText(findTestObject(""Page_The Internet/input_Password_password""), ""SuperSecretPassword!"")",Chrome 134.0.6998.118,,,25-03-2025 18:02:09,25-03-2025 18:02:10,0.918s,PASSED
+"click(findTestObject(""Page_The Internet/i_Login""))",Chrome 134.0.6998.118,,,25-03-2025 18:02:10,25-03-2025 18:02:12,1.955s,PASSED
+"verifyElementPresent(findTestObject(""Page_The Internet/div_You logged into a secure area""), 0)",Chrome 134.0.6998.118,,,25-03-2025 18:02:12,25-03-2025 18:02:13,0.419s,PASSED
+"verifyElementPresent(findTestObject(""Page_The Internet/a_Logout""), 0)",Chrome 134.0.6998.118,,,25-03-2025 18:02:13,25-03-2025 18:02:13,0.281s,PASSED
+closeBrowser(),Chrome 134.0.6998.118,,,25-03-2025 18:02:13,25-03-2025 18:02:13,0.398s,PASSED
+,,,,,,,
+Test Cases/DemoTests/Test_4_Script_mode,Chrome 134.0.6998.118,,@sanity,25-03-2025 18:02:13,25-03-2025 18:02:43,29.798s,PASSED
+"openBrowser("""")",Chrome 134.0.6998.118,,,25-03-2025 18:02:14,25-03-2025 18:02:17,3.256s,PASSED
+"navigateToUrl(""https://the-internet.herokuapp.com/login"")",Chrome 134.0.6998.118,,,25-03-2025 18:02:17,25-03-2025 18:02:37,20.378s,PASSED
+"setText(findTestObject(""Object Repository/Page_The Internet/input_Username_username""), ""tomsmith"")",Chrome 134.0.6998.118,,,25-03-2025 18:02:37,25-03-2025 18:02:38,0.992s,PASSED
+"setText(findTestObject(""Object Repository/Page_The Internet/input_Password_password""), ""SuperSecretPassword!"")",Chrome 134.0.6998.118,,,25-03-2025 18:02:38,25-03-2025 18:02:39,1.212s,PASSED
+"click(findTestObject(""Object Repository/Page_The Internet/i_Login""))",Chrome 134.0.6998.118,,,25-03-2025 18:02:39,25-03-2025 18:02:42,2.180s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Page_The Internet/div_You logged into a secure area""), 1000)",Chrome 134.0.6998.118,,,25-03-2025 18:02:42,25-03-2025 18:02:42,0.435s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Page_The Internet/a_Logout""), 1000)",Chrome 134.0.6998.118,,,25-03-2025 18:02:42,25-03-2025 18:02:42,0.331s,PASSED
+closeBrowser(),Chrome 134.0.6998.118,,,25-03-2025 18:02:42,25-03-2025 18:02:43,0.750s,PASSED

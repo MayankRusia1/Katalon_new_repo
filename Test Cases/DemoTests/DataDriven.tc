@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>DataDriven</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>803827a4-1edf-4eb2-8bad-607d1be97c13</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>b029052f-d345-4131-8529-ad00517102a0</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/LoginData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a916c662-5313-40e2-bdc6-1bf4c7ffab62</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>b029052f-d345-4131-8529-ad00517102a0</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>username</value>
+      <variableId>5a55ec82-2f82-4314-8a81-f5b0e718f8f0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>b029052f-d345-4131-8529-ad00517102a0</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>password</value>
+      <variableId>e23c3307-20ac-414b-91bb-e5dabbc5c2ac</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://the-internet.herokuapp.com/login'</defaultValue>
+      <description></description>
+      <id>a916c662-5313-40e2-bdc6-1bf4c7ffab62</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>5a55ec82-2f82-4314-8a81-f5b0e718f8f0</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e23c3307-20ac-414b-91bb-e5dabbc5c2ac</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>
