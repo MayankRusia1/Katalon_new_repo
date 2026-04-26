@@ -1,0 +1,3 @@
+Hithere
+i am in d.txt file in dev branch
+>>>>>>> dev
